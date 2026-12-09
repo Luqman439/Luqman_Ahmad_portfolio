@@ -4,105 +4,141 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | Luqman Ahmad</title>
+    <meta name="description" content="Luqman Ahmad – GIS Analyst with 5 years of experience in spatial analysis, remote sensing, WebGIS and spatial planning. MSc Applied Geoinformatics, University of Salzburg.">
+    <meta name="author" content="Luqman Ahmad">
+    <meta property="og:title" content="About | Luqman Ahmad">
+    <meta property="og:description" content="Luqman Ahmad – GIS Analyst with 5 years of experience in spatial analysis, remote sensing, WebGIS and spatial planning. MSc Applied Geoinformatics, University of Salzburg.">
+    <meta property="og:image" content="assets/img/profile.jpg">
+    <link rel="icon" href="assets/img/profile.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 <header>
-    <div class="container navbar">
-        <a href="index.html" class="logo">E-Porfolio<span> - </span>Luqman</a>
-        <div class="menu-icon" id="menuIcon">
+    <nav class="container navbar">
+        <a href="index.html" class="logo">E-Portfolio<span> · </span>Luqman</a>
+        <button class="menu-icon" id="menuIcon" aria-label="Open menu" aria-expanded="false">
             <i class="fas fa-bars"></i>
-        </div>
+        </button>
         <ul class="nav-links" id="navLinks">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html" class="active">About</a></li>
+            <li><a href="experience.html">Experience</a></li>
             <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="education.html">Education</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="cv.html">CV</a></li>
         </ul>
-    </div>
+    </nav>
 </header>
 
 <main>
-    <div class="container about-page">
-        <div class="about-header">
-            <h1>Luqman Ahmad</h1>
-            <p class="subtitle">GIS Analyst | Geospatial Data Scientist</p>
-            <p class="location"><i class="fas fa-map-marker-alt"></i> Salzburg, Austria · Islamabad, Pakistan</p>
-        </div>
+    <div class="container page">
+        <h1>About me</h1>
+        <p class="tagline">GIS Analyst · Remote Sensing · WebGIS · Spatial Planning</p>
+        <p class="section-subtitle"><i class="fas fa-map-marker-alt"></i> Salzburg, Austria</p>
 
         <div class="about-grid">
             <div class="about-text">
-                <h2>Professional profile</h2>
-                <p>I am a GIS professional with 4+ years of experience in geospatial data analysis, remote sensing, and WebGIS development. Currently pursuing an MSc in Applied Geoinformatics at Paris Lodron University Salzburg (EQF level 7), I turn complex spatial data into actionable insights for urban planning, hydrology, and environmental monitoring.</p>
-                <p>My work covers drought monitoring (Thar District), change detection (Potohar region), land suitability, and interactive WebGIS solutions. I am passionate about using Earth observation to support sustainable development.</p>
+                <h2 style="margin-top:1rem;">Profile</h2>
+                <p>I am a GIS professional with five years of hands-on experience in spatial analysis, remote sensing, WebGIS and geodata management, now studying for an MSc in Applied Geoinformatics at the University of Salzburg.</p>
+                <p>I have produced land use and master planning maps for large housing and development projects, built workflows to create and publish geodata, and analysed flood hazard and drought with satellite data.</p>
+                <p>At Salzburg I work with Austrian open geodata and coordinate systems, and I hold three Esri MOOC certificates in spatial data science, Enterprise GIS and geo apps. I want to bring these skills to public-sector GIS, spatial planning and real estate development in Austria.</p>
             </div>
-            <div class="about-highlights">
-                <div class="highlight-item"><i class="fas fa-graduation-cap"></i> <strong>MSc Applied Geoinformatics</strong><br>Paris Lodron University Salzburg</div>
-                <div class="highlight-item"><i class="fas fa-map-marked-alt"></i> <strong>BSc Geo‑Informatics</strong><br>Arid Agriculture University, GPA 3.32/4.0</div>
-                <div class="highlight-item"><i class="fas fa-language"></i> <strong>Languages</strong><br>Urdu · English · Punjabi · German (beginner)</div>
-            </div>
+            <aside class="about-highlights">
+                <div class="highlight-item"><i class="fas fa-graduation-cap"></i><div><strong>MSc Applied Geoinformatics</strong><br>Paris Lodron University of Salzburg (since 03/2026)</div></div>
+                <div class="highlight-item"><i class="fas fa-map-marked-alt"></i><div><strong>BSc Geo-Informatics</strong><br>PMAS Arid Agriculture University · GPA 3.32/4.0</div></div>
+                <div class="highlight-item"><i class="fas fa-briefcase"></i><div><strong>5 years GIS experience</strong><br>3 companies + 1-year internship at PMD</div></div>
+                <div class="highlight-item"><i class="fas fa-award"></i><div><strong>3 Esri MOOC certificates</strong><br>Spatial Data Science · Enterprise GIS · Geo Apps</div></div>
+                <div class="highlight-item"><i class="fas fa-language"></i><div><strong>Languages</strong><br>English (C1) · German (A1, improving) · Urdu &amp; Punjabi (native)</div></div>
+            </aside>
         </div>
 
-        <div class="core-skills">
-            <h2>Core competencies</h2>
-            <div class="skill-tags">
-                <span>ArcGIS Pro</span><span>QGIS</span><span>Google Earth Engine</span><span>Leaflet.js</span>
-                <span>Spatial Analysis</span><span>Remote Sensing</span><span>Python for GIS</span>
-                <span>WebGIS Development</span><span>Change Detection</span><span>Land Suitability</span>
-            </div>
-        </div>
+        <h2>Highlights</h2>
+        <ul class="key-points">
+            <li class="reveal"><strong>5 years</strong> of GIS work in three companies, plus a one-year internship at the Pakistan Meteorological Department</li>
+            <li class="reveal"><strong>Planning &amp; real estate:</strong> land use and master planning maps for housing and development projects</li>
+            <li class="reveal"><strong>Hazard &amp; environment:</strong> flood hazard mapping, drought monitoring (NDVI, SIF), change detection</li>
+            <li class="reveal"><strong>Geodata &amp; WebGIS:</strong> workflows to create, manage and publish GIS data on web maps</li>
+            <li class="reveal"><strong>Austrian context:</strong> Land Salzburg open data, MGI / Gauss-Krüger and UTM 33N, OSM network analysis</li>
+        </ul>
 
         <h2>Professional journey</h2>
         <div class="exp-timeline">
-            <div class="exp-item">
-                <div class="exp-logo">
-                    <img src="assets/img/kbd-logo.png" alt="KBD Logo" onerror="this.style.display='none'">
-                </div>
+            <div class="exp-item reveal">
+                <div class="exp-logo"><img src="assets/img/kbd-logo.png" alt="Kohistan Builders &amp; Developers logo" onerror="this.outerHTML='&lt;i class=&quot;fas fa-briefcase&quot;&gt;&lt;/i&gt;'"></div>
                 <div class="exp-content">
+                    <span class="exp-date">06/2023 – 02/2026</span>
                     <h3>GIS Developer</h3>
-                    <div class="exp-meta">Kohistan Builders & Developers · Islamabad (2023 – Present)</div>
-                    <p>Map digitization, web map publishing (Leaflet), master planning maps, CEO reporting.</p>
+                    <div class="exp-meta">Kohistan Builders &amp; Developers · Islamabad, Pakistan</div>
+                    <ul>
+                        <li>Produced GIS maps for land use and master planning of development projects</li>
+                        <li>Developed efficient workflows to create and publish GIS data on web maps</li>
+                    </ul>
                 </div>
             </div>
-            <div class="exp-item">
-                <div class="exp-logo">
-                    <img src="assets/img/FDH-logo.png" alt="FDH Logo" onerror="this.style.display='none'">
-                </div>
+            <div class="exp-item reveal">
+                <div class="exp-logo"><img src="assets/img/FDH-logo.png" alt="Future Development Holdings (FDH) logo" onerror="this.outerHTML='&lt;i class=&quot;fas fa-briefcase&quot;&gt;&lt;/i&gt;'"></div>
                 <div class="exp-content">
+                    <span class="exp-date">01/2022 – 06/2023</span>
                     <h3>GIS Developer</h3>
-                    <div class="exp-meta">Future Development Holdings (FDH) · Islamabad (Jan 2022 – June 2023)</div>
-                    <p>Geospatial data analysis, thematic maps for construction planning, GIS workflows.</p>
+                    <div class="exp-meta">Future Development Holdings (FDH) · Islamabad, Pakistan</div>
+                    <ul>
+                        <li>Ran geospatial data analysis, developed GIS applications and maintained records of spatial datasets</li>
+                        <li>Set up data management workflows to build a reliable system of records</li>
+                    </ul>
                 </div>
             </div>
-            <div class="exp-item">
-                <div class="exp-logo">
-                    <img src="assets/img/greenage-logo.png" alt="GreenAge Logo" onerror="this.style.display='none'">
-                </div>
+            <div class="exp-item reveal">
+                <div class="exp-logo"><img src="assets/img/greenage-logo.png" alt="GreenAge Services logo" onerror="this.outerHTML='&lt;i class=&quot;fas fa-briefcase&quot;&gt;&lt;/i&gt;'"></div>
                 <div class="exp-content">
+                    <span class="exp-date">04/2021 – 01/2022</span>
                     <h3>GIS Associate</h3>
-                    <div class="exp-meta">GreenAge Services · Rawalpindi (Apr 2021 – Jan 2022)</div>
-                    <p>Spatial databases, GPS field collection, aerial image interpretation.</p>
+                    <div class="exp-meta">GreenAge Services · Rawalpindi, Pakistan</div>
+                    <ul>
+                        <li>Maintained relational geodatabases and GIS layers across several servers with spatial and temporal accuracy</li>
+                        <li>Collected field data with GPS data loggers and post-processed it in GIS</li>
+                    </ul>
                 </div>
             </div>
-            <div class="exp-item">
-                <div class="exp-logo">
-                    <img src="assets/img/PMD-logo.png" alt="PMD Logo" onerror="this.style.display='none'">
-                </div>
+            <div class="exp-item reveal">
+                <div class="exp-logo"><img src="assets/img/PMD-logo.png" alt="Pakistan Meteorological Department logo" onerror="this.outerHTML='&lt;i class=&quot;fas fa-briefcase&quot;&gt;&lt;/i&gt;'"></div>
                 <div class="exp-content">
-                    <h3>GIS Internee</h3>
-                    <div class="exp-meta">Pakistan Meteorological Department · Islamabad (Feb 2020 – Feb 2021)</div>
-                    <p>Drought analysis (Thar District) with NDVI/SIF, Google Earth Engine, land cover classification.</p>
+                    <span class="exp-date">02/2020 – 02/2021</span>
+                    <h3>GIS Intern</h3>
+                    <div class="exp-meta">Pakistan Meteorological Department · Islamabad, Pakistan</div>
+                    <ul>
+                        <li>Analysed drought in Thar District with NDVI and SIF to monitor vegetation health</li>
+                        <li>Used Google Earth Engine for vegetation indices and environmental monitoring</li>
+                    </ul>
                 </div>
             </div>
+        </div>
+        <a href="experience.html" class="btn btn-outline">Full experience <i class="fas fa-arrow-right"></i></a>
+
+        <div class="cta reveal">
+            <div>
+                <h3>Looking for a GIS analyst in Austria?</h3>
+                <p>Open to roles in public-sector GIS, spatial planning and real estate development.</p>
+            </div>
+            <a href="contact.html" class="btn"><i class="fas fa-paper-plane"></i> Get in touch</a>
         </div>
     </div>
 </main>
 
 <footer>
     <div class="container">
-        <p>© 2026 Luqman Ahmad — GIS Analyst</p>
+        <div class="footer-links">
+            <a href="mailto:luqman439@live.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/Luqman439" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/luqman-ahmad-gis" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://storymaps.arcgis.com/stories/0b466cf7143049e6a233bb2361ec94fe" target="_blank" rel="noopener" aria-label="ArcGIS StoryMap"><i class="fas fa-map-location-dot"></i></a>
+        </div>
+        <p>© <span id="year">2026</span> Luqman Ahmad — GIS Analyst · Remote Sensing · WebGIS · Spatial Planning</p>
     </div>
 </footer>
 

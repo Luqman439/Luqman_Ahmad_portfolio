@@ -4,80 +4,113 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills | Luqman Ahmad</title>
+    <meta name="description" content="Luqman Ahmad – GIS Analyst with 5 years of experience in spatial analysis, remote sensing, WebGIS and spatial planning. MSc Applied Geoinformatics, University of Salzburg.">
+    <meta name="author" content="Luqman Ahmad">
+    <meta property="og:title" content="Skills | Luqman Ahmad">
+    <meta property="og:description" content="Luqman Ahmad – GIS Analyst with 5 years of experience in spatial analysis, remote sensing, WebGIS and spatial planning. MSc Applied Geoinformatics, University of Salzburg.">
+    <meta property="og:image" content="assets/img/profile.jpg">
+    <link rel="icon" href="assets/img/profile.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 <header>
-    <div class="container navbar">
-        <a href="index.html" class="logo">Luqman<span>.</span>GIS</a>
-        <div class="menu-icon" id="menuIcon">
+    <nav class="container navbar">
+        <a href="index.html" class="logo">E-Portfolio<span> · </span>Luqman</a>
+        <button class="menu-icon" id="menuIcon" aria-label="Open menu" aria-expanded="false">
             <i class="fas fa-bars"></i>
-        </div>
+        </button>
         <ul class="nav-links" id="navLinks">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="skills.html" class="active">Skills</a></li>
             <li><a href="experience.html">Experience</a></li>
             <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html" class="active">Skills</a></li>
             <li><a href="education.html">Education</a></li>
-            <li><a href="cv.html">CV</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="cv.html">CV</a></li>
         </ul>
-    </div>
+    </nav>
 </header>
 
 <main>
-    <div class="container">
-        <h1>Technical Skills</h1>
-        <div class="skills-grid">
-            <div class="skill-card">
+    <div class="container page">
+        <h1>Skills &amp; software</h1>
+        <p class="section-subtitle">Tools and methods I use for spatial analysis, remote sensing, planning and WebGIS.</p>
+        <div class="card-grid">
+            <div class="card reveal">
                 <i class="fas fa-map-marked-alt"></i>
-                <h3>Core GIS & Analysis</h3>
-                <div class="skill-tags">
-                    <span>ArcGIS Pro</span><span>QGIS</span><span>ERDAS Imagine</span>
-                    <span>Spatial Analysis</span><span>Overlay Analysis</span><span>Land Suitability</span>
-                </div>
+                <h3>GIS &amp; mapping</h3>
+                    <div class="skill-tags"><span>ArcGIS Pro (Spatial &amp; Network Analyst)</span><span>ArcMap</span><span>ArcScene</span><span>QGIS</span><span>Global Mapper</span><span>Google Earth</span></div>
             </div>
-            <div class="skill-card">
-                <i class="fas fa-satellite-dish"></i>
-                <h3>Remote Sensing & EO</h3>
-                <div class="skill-tags">
-                    <span>Google Earth Engine</span><span>NDVI / SIF</span>
-                    <span>Change Detection</span><span>Raster Masking</span>
-                </div>
+            <div class="card reveal">
+                <i class="fas fa-satellite"></i>
+                <h3>Remote sensing</h3>
+                    <div class="skill-tags"><span>Google Earth Engine</span><span>ERDAS Imagine</span><span>NDVI / SIF analysis</span><span>Land use classification</span><span>Change detection</span></div>
             </div>
-            <div class="skill-card">
+            <div class="card reveal">
+                <i class="fas fa-layer-group"></i>
+                <h3>Spatial analysis</h3>
+                    <div class="skill-tags"><span>Map algebra</span><span>Multi-criteria suitability</span><span>Solar radiation</span><span>Network analysis</span><span>Least-cost analysis</span></div>
+            </div>
+            <div class="card reveal">
+                <i class="fas fa-brain"></i>
+                <h3>Spatial data science</h3>
+                    <div class="skill-tags"><span>Prediction models</span><span>Space-time pattern mining</span><span>Deep-learning object detection</span><span>Jupyter Notebook</span></div>
+            </div>
+            <div class="card reveal">
+                <i class="fas fa-city"></i>
+                <h3>Planning &amp; design</h3>
+                    <div class="skill-tags"><span>Master planning maps</span><span>Cartography</span><span>3D GIS</span><span>AutoCAD</span><span>Illustrator</span><span>Photoshop</span><span>MS Office</span></div>
+            </div>
+            <div class="card reveal">
                 <i class="fas fa-globe"></i>
-                <h3>WebGIS & Dev</h3>
-                <div class="skill-tags">
-                    <span>Leaflet.js</span><span>Web Map Publishing</span>
-                    <span>JavaScript/HTML/CSS</span><span>GIS Data Management</span>
-                </div>
+                <h3>WebGIS &amp; data</h3>
+                    <div class="skill-tags"><span>ArcGIS Online</span><span>StoryMaps</span><span>Enterprise GIS</span><span>Leaflet web maps</span><span>Relational databases</span></div>
             </div>
-            <div class="skill-card">
-                <i class="fas fa-draw-polygon"></i>
-                <h3>Cartography & Design</h3>
-                <div class="skill-tags">
-                    <span>Adobe Illustrator</span><span>Photoshop</span>
-                    <span>AutoCAD</span><span>Global Mapper</span>
-                </div>
+            <div class="card reveal">
+                <i class="fas fa-compass"></i>
+                <h3>Data &amp; CRS</h3>
+                    <div class="skill-tags"><span>OpenStreetMap</span><span>Land Salzburg Open Data</span><span>PVGIS</span><span>MGI / Gauss-Krüger</span><span>UTM 33N</span></div>
+            </div>
+            <div class="card reveal">
+                <i class="fas fa-location-crosshairs"></i>
+                <h3>Field survey</h3>
+                    <div class="skill-tags"><span>GNSS survey</span><span>GPS data loggers</span><span>Mobile survey</span></div>
             </div>
         </div>
 
-        <h2>Application Domains</h2>
-        <div class="domains-grid">
-            <div class="domain-card"><i class="fas fa-seedling"></i><h4>🌍 Earth Sciences</h4><p>Drought monitoring, vegetation health</p></div>
-            <div class="domain-card"><i class="fas fa-city"></i><h4>🏙️ Urban Planning</h4><p>Housing schemes & construction planning</p></div>
-            <div class="domain-card"><i class="fas fa-water"></i><h4>💧 Hydrology & Water</h4><p>Rainwater harvesting site selection</p></div>
-            <div class="domain-card"><i class="fas fa-leaf"></i><h4>🌿 Environmental Monitoring</h4><p>Change detection, Potohar region</p></div>
+        <h2>Application domains</h2>
+        <div class="card-grid">
+            <div class="card reveal"><i class="fas fa-city"></i><h3>Urban &amp; spatial planning</h3><p>Master planning and land use maps for housing and development projects.</p></div>
+            <div class="card reveal"><i class="fas fa-water"></i><h3>Hazards &amp; water</h3><p>Flood hazard assessment and rainwater harvesting site selection.</p></div>
+            <div class="card reveal"><i class="fas fa-seedling"></i><h3>Environment &amp; climate</h3><p>Drought monitoring, vegetation health and change detection.</p></div>
+            <div class="card reveal"><i class="fas fa-solar-panel"></i><h3>Energy &amp; ecology</h3><p>Solar potential assessment and habitat connectivity modelling.</p></div>
+        </div>
+
+        <h2>Languages</h2>
+        <div class="lang-grid">
+            <div class="lang reveal"><strong>English</strong><span>Fluent (C1)</span><div class="bar"><div style="width:85%"></div></div></div>
+            <div class="lang reveal"><strong>German</strong><span>Beginner (A1), improving</span><div class="bar"><div style="width:20%"></div></div></div>
+            <div class="lang reveal"><strong>Urdu</strong><span>Native</span><div class="bar"><div style="width:100%"></div></div></div>
+            <div class="lang reveal"><strong>Punjabi</strong><span>Native</span><div class="bar"><div style="width:100%"></div></div></div>
         </div>
     </div>
 </main>
 
 <footer>
-    <div class="container">© 2026 Luqman Ahmad – GIS Analyst</div>
+    <div class="container">
+        <div class="footer-links">
+            <a href="mailto:luqman439@live.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/Luqman439" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/luqman-ahmad-gis" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://storymaps.arcgis.com/stories/0b466cf7143049e6a233bb2361ec94fe" target="_blank" rel="noopener" aria-label="ArcGIS StoryMap"><i class="fas fa-map-location-dot"></i></a>
+        </div>
+        <p>© <span id="year">2026</span> Luqman Ahmad — GIS Analyst · Remote Sensing · WebGIS · Spatial Planning</p>
+    </div>
 </footer>
 
 <script src="script.js"></script>
