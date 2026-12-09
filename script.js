@@ -3,13 +3,19 @@ const menuIcon = document.getElementById('menuIcon');
 const navLinks = document.getElementById('navLinks');
 
 if (menuIcon && navLinks) {
-    menuIcon.addEventListener('click', () => {
-        const open = navLinks.classList.toggle('active');
-        menuIcon.setAttribute('aria-expanded', open);
+    const setMenu = open => {
+        navLinks.classList.toggle('active', open);
+        menuIcon.setAttribute('aria-expanded', String(open));
+        menuIcon.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
         menuIcon.innerHTML = open ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
-    });
+    };
+    menuIcon.addEventListener('click', () => setMenu(!navLinks.classList.contains('active')));
+    // Close the menu (and reset the icon) when a link is chosen or Escape is pressed
     navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => navLinks.classList.remove('active'));
+        link.addEventListener('click', () => setMenu(false));
+    });
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && navLinks.classList.contains('active')) setMenu(false);
     });
 }
 
